@@ -1,0 +1,23 @@
+{
+    "name": "lan-messenger",
+    "version": "1.0.20",
+    "description": "Serverless LAN Chat Messenger with P2P messaging and file sharing",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "keywords": [
+        "chat",
+        "lan",
+        "p2p",
+        "messenger",
+        "webrtc"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^5.2.1",
+        "simple-peer": "^9.11.1",
+        "socket.io": "^4.8.1"
+    }
+}
