@@ -1,3 +1,15 @@
+<img width="1131" height="535" alt="image" src="https://github.com/user-attachments/assets/e301aeaf-a501-47d6-8253-13ad464973df" />
+
+
+<img width="1130" height="532" alt="image" src="https://github.com/user-attachments/assets/0334f9ef-79fe-4514-bff0-98bf563579e6" />
+
+
+<img width="1130" height="632" alt="image" src="https://github.com/user-attachments/assets/6348657a-3e1a-402f-85ca-87b1899f9f2f" />
+
+
+<img width="1132" height="636" alt="image" src="https://github.com/user-attachments/assets/2226ab38-6d10-467d-be32-992d6cbcbdbf" />
+
+
 # LAN Messenger
 
 
@@ -37,6 +49,7 @@ lanmessenger1.2.29/
 ├── storage.js           # LocalStorage wrapper
 ├── utils.js             # Utility functions
 └── package.json         # Dependencies
+
 
 
 
