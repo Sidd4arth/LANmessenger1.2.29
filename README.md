@@ -40,15 +40,16 @@ lanmessenger1.2.29/
 ├── main.js              # Electron main process
 ├── renderer.js          # UI logic
 ├── index.html           # Application structure
-├── styles.css           # Premium dark theme
+├── styles.css           # 
 ├── discovery.js         # Peer discovery (UDP)
 ├── signaling.js         # WebRTC signaling
 ├── connection-manager.js # WebRTC connections
 ├── message-handler.js   # Message protocol
-├── file-transfer.js     # File sharing
+├── file-transfer.js     # 
 ├── storage.js           # LocalStorage wrapper
 ├── utils.js             # Utility functions
 └── package.json         # Dependencies
+
 
 
 
